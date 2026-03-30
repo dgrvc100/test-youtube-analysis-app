@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+token.json
+client_secret_web.json
+data/raw/
+data/processed/
+reports/
